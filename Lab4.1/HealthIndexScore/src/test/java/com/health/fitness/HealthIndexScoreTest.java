@@ -9,9 +9,9 @@ class HealthIndexScoreTest {
     void TC001_NormalValue() {
 
         HealthIndexScore health =
-                new HealthIndexScore(43, 73, 21);
+                new HealthIndexScore(35, 73, 15);
 
-        assertEquals(10, health.getTotalScore());
+        assertEquals(8, health.getTotalScore());
 
         assertEquals(
             HealthIndexScore.FitnessLevel.STANDARD,
@@ -23,9 +23,9 @@ class HealthIndexScoreTest {
     void TC002_VO2Max_Min() {
 
         HealthIndexScore health =
-                new HealthIndexScore(25, 73, 21);
+                new HealthIndexScore(0, 73, 15);
 
-        assertEquals(8, health.getTotalScore());
+        assertEquals(6, health.getTotalScore());
 
         assertEquals(
             HealthIndexScore.FitnessLevel.STANDARD,
@@ -37,9 +37,9 @@ class HealthIndexScoreTest {
     void TC003_VO2Max_MinPlus() {
 
         HealthIndexScore health =
-                new HealthIndexScore(26, 73, 21);
+                new HealthIndexScore(1, 73, 15);
 
-        assertEquals(8, health.getTotalScore());
+        assertEquals(6, health.getTotalScore());
 
         assertEquals(
             HealthIndexScore.FitnessLevel.STANDARD,
@@ -51,9 +51,9 @@ class HealthIndexScoreTest {
     void TC004_VO2Max_MaxMinus() {
 
         HealthIndexScore health =
-                new HealthIndexScore(59, 73, 21);
+                new HealthIndexScore(59, 73, 15);
 
-        assertEquals(11, health.getTotalScore());
+        assertEquals(10, health.getTotalScore());
 
         assertEquals(
             HealthIndexScore.FitnessLevel.STANDARD,
@@ -65,9 +65,9 @@ class HealthIndexScoreTest {
     void TC005_VO2Max_Max() {
 
         HealthIndexScore health =
-                new HealthIndexScore(60, 73, 21);
+                new HealthIndexScore(60, 73, 15);
 
-        assertEquals(11, health.getTotalScore());
+        assertEquals(10, health.getTotalScore());
 
         assertEquals(
             HealthIndexScore.FitnessLevel.STANDARD,
@@ -79,12 +79,12 @@ class HealthIndexScoreTest {
     void TC006_RHR_Min() {
 
         HealthIndexScore health =
-                new HealthIndexScore(43, 40, 21);
+                new HealthIndexScore(35, 40, 15);
 
-        assertEquals(12, health.getTotalScore());
+        assertEquals(10, health.getTotalScore());
 
         assertEquals(
-            HealthIndexScore.FitnessLevel.EXCELLENT,
+            HealthIndexScore.FitnessLevel.STANDARD,
             health.getFitnessLevel()
         );
     }
@@ -93,12 +93,12 @@ class HealthIndexScoreTest {
     void TC007_RHR_MinPlus() {
 
         HealthIndexScore health =
-                new HealthIndexScore(43, 41, 21);
+                new HealthIndexScore(35, 41, 15);
 
-        assertEquals(12, health.getTotalScore());
+        assertEquals(10, health.getTotalScore());
 
         assertEquals(
-            HealthIndexScore.FitnessLevel.EXCELLENT,
+            HealthIndexScore.FitnessLevel.STANDARD,
             health.getFitnessLevel()
         );
     }
@@ -107,9 +107,9 @@ class HealthIndexScoreTest {
     void TC008_RHR_MaxMinus() {
 
         HealthIndexScore health =
-                new HealthIndexScore(43, 219, 21);
+                new HealthIndexScore(35, 219, 15);
 
-        assertEquals(8, health.getTotalScore());
+        assertEquals(6, health.getTotalScore());
 
         assertEquals(
             HealthIndexScore.FitnessLevel.STANDARD,
@@ -121,9 +121,9 @@ class HealthIndexScoreTest {
     void TC009_RHR_Max() {
 
         HealthIndexScore health =
-                new HealthIndexScore(43, 220, 21);
+                new HealthIndexScore(35, 220, 15);
 
-        assertEquals(8, health.getTotalScore());
+        assertEquals(6, health.getTotalScore());
 
         assertEquals(
             HealthIndexScore.FitnessLevel.STANDARD,
@@ -135,9 +135,9 @@ class HealthIndexScoreTest {
     void TC010_HRR_Min() {
 
         HealthIndexScore health =
-                new HealthIndexScore(43, 73, 12);
+                new HealthIndexScore(35, 73, 0);
 
-        assertEquals(9, health.getTotalScore());
+        assertEquals(6, health.getTotalScore());
 
         assertEquals(
             HealthIndexScore.FitnessLevel.STANDARD,
@@ -149,9 +149,9 @@ class HealthIndexScoreTest {
     void TC011_HRR_MinPlus() {
 
         HealthIndexScore health =
-                new HealthIndexScore(43, 73, 13);
+                new HealthIndexScore(35, 73, 1);
 
-        assertEquals(9, health.getTotalScore());
+        assertEquals(6, health.getTotalScore());
 
         assertEquals(
             HealthIndexScore.FitnessLevel.STANDARD,
@@ -163,9 +163,9 @@ class HealthIndexScoreTest {
     void TC012_HRR_MaxMinus() {
 
         HealthIndexScore health =
-                new HealthIndexScore(43, 73, 29);
+                new HealthIndexScore(35, 73, 29);
 
-        assertEquals(11, health.getTotalScore());
+        assertEquals(10, health.getTotalScore());
 
         assertEquals(
             HealthIndexScore.FitnessLevel.STANDARD,
@@ -177,9 +177,9 @@ class HealthIndexScoreTest {
     void TC013_HRR_Max() {
 
         HealthIndexScore health =
-                new HealthIndexScore(43, 73, 30);
+                new HealthIndexScore(35, 73, 30);
 
-        assertEquals(11, health.getTotalScore());
+        assertEquals(10, health.getTotalScore());
 
         assertEquals(
             HealthIndexScore.FitnessLevel.STANDARD,
